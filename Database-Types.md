@@ -8,6 +8,14 @@ for example a desktop or server CPU, or a mainframe computer.In most cases, a ce
 used by an organisation, or an institution. Users access a centralized database through a computer network.
 
 
+### Advantages
+***
+
+1: All the information can be accessed at the same time from the same location.
+
+2: Data kept in the same location is easier to be changed.
+
+3: Less cost on Centralized database systems as labour, power supply and maintenance costs are all minimized.
 
 
 ## Distributed DATABASE
@@ -35,5 +43,4 @@ A distributed database is a database in which portions of the database are store
 2: Network traffic is increased in a distributed database.
 
 3: Different DBMS products are used in different systems which increases in complexity of the system.
-
 
