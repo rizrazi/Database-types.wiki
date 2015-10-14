@@ -18,6 +18,15 @@ used by an organisation, or an institution. Users access a centralized database 
 3: Less cost on Centralized database systems as labour, power supply and maintenance costs are all minimized.
 
 
+### Disadvantages
+***
+
+1: All the Information is stored at on place so there maybe chance of All Data destroying.
+
+2: Server can be busy if Many User access data at same time.
+
+ 
+
 ## Distributed DATABASE
 ***
 
