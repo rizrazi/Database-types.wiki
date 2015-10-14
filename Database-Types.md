@@ -7,19 +7,24 @@ and maintained in a single location. This location is most often a central compu
 for example a desktop or server CPU, or a mainframe computer.In most cases, a centralized database would be
 used by an organisation, or an institution. Users access a centralized database through a computer network.
 
-## Advantages
+### Advantages
 ***
 
 1: Data can be stored in different systems like personal computers, servers, mainframes, etc.
+
 2: user doesn’t know where the data is located physically. Database presents the data to the user as if it were located locally.
+
 3: Even if a system fails the integrity of the distributed database is maintained.
+
 4: Distributed database is secure.
 
-## Disadvantages
+### Disadvantages
 ***
 
 1: Data is accessed from a remote system, performance is reduced.
+
 2: Network traffic is increased in a distributed database.
+
 3: Different DBMS products are used in different systems which increases in complexity of the system.
 
 
