@@ -7,6 +7,15 @@ and maintained in a single location. This location is most often a central compu
 for example a desktop or server CPU, or a mainframe computer.In most cases, a centralized database would be
 used by an organisation, or an institution. Users access a centralized database through a computer network.
 
+
+
+
+## Distributed DATABASE
+***
+
+A distributed database is a database in which portions of the database are stored on multiple computers. Users have access to the portion of the database at their location so that they can access the data relevant to their tasks without interfering with the work of others.
+
+
 ### Advantages
 ***
 
@@ -28,8 +37,3 @@ used by an organisation, or an institution. Users access a centralized database 
 3: Different DBMS products are used in different systems which increases in complexity of the system.
 
 
-
-## Distributed DATABASE
-***
-
-A distributed database is a database in which portions of the database are stored on multiple computers. Users have access to the portion of the database at their location so that they can access the data relevant to their tasks without interfering with the work of others.
